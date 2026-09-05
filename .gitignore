@@ -1,0 +1,23 @@
+# Modelos de ML — distribuídos via GitHub Releases (ver scripts/download_models.sh)
+app/src/main/assets/models/*.tflite
+app/src/main/assets/models/*.ptl
+
+# Android / Gradle
+*.iml
+.gradle/
+build/
+local.properties
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# macOS
+.DS_Store
+
+# Notebooks
+.ipynb_checkpoints/

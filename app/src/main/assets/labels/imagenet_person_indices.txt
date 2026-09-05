@@ -1,0 +1,45 @@
+# ImageNet-1000 class indices that strongly imply a person is in the image.
+# Inline comments after '#' are stripped by AssetLabels.kt.
+
+# Clothing & headwear
+400  # academic_gown
+433  # bathing_cap
+445  # bib
+459  # brassiere
+463  # breastplate
+474  # cardigan
+515  # cowboy_hat
+617  # lab_coat
+638  # maillot
+639  # maillot, tank suit
+655  # miniskirt
+668  # mortarboard
+790  # shower_cap
+802  # snorkel
+808  # sombrero
+834  # suit
+837  # sunglass
+838  # sunglasses
+841  # sweatshirt
+869  # trench_coat
+906  # Windsor_tie
+
+# Personal gear & sports
+414  # backpack
+749  # purse
+752  # racket
+768  # rugby_ball
+770  # running_shoe
+780  # sax
+794  # shopping_basket
+795  # shopping_cart
+820  # stage
+829  # stretcher
+852  # tennis_ball
+880  # unicycle
+890  # volleyball
+
+# Explicit person classes
+981  # ballplayer
+982  # groom
+983  # scuba_diver
